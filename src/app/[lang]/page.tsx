@@ -11,7 +11,6 @@ import {
   ContactSection,
 } from "@/components/Sections";
 import { ArchitecturalModel } from "@/components/ArchitecturalModel";
-import { Metadata } from "next/dist/lib/metadata/types/metadata-interface";
 export async function generateMetadata({
   params,
 }: {
@@ -39,9 +38,3 @@ export default async function HomePage({
     </main>
   );
 }
-export const metadata: Metadata = {
-  // اترك الأسطر الموجودة كما هي
-  verification: {
-    google: "uOjbflJM_Bh5w-IXCIkDrkWCqYHWhOoWl9KPH0fG9xM",
-  },
-};

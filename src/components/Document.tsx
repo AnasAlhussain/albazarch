@@ -29,7 +29,13 @@ export function Document({
       dir={lang === "ar" ? "rtl" : "ltr"}
       className={`${arabic.variable} ${manrope.variable}`}
     >
-      <body>{children}</body>
+     <head>
+  <meta
+    name="google-site-verification"
+    content="uOjbflJM_Bh5w-IXCIkDrkWCqYHWhOoWl9KPH0fG9xM"
+  />
+</head>
+<body>{children}</body>
     </html>
   );
 }
