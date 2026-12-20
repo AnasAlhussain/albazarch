@@ -1,0 +1,19 @@
+# Albaz Alarabi — confirmed requirements
+
+Build three primary pages in Arabic (default, RTL) and English (LTR): Home, About, Projects & Services. Use Next.js App Router, TypeScript, Tailwind, Next Image, Lucide, static pre-rendering and locally hosted fonts. Deliver an image-led architectural editorial design with cinematic hero, asymmetric portfolio, concise copy, transparent concept-image labels, responsive navigation and accessible interactions.
+
+The approved direction includes a lightweight interactive 3D architectural model, deferred until visible, with reduced-motion and WebGL alternatives. It is an illustrative study, not an actual company project.
+
+## Content integrity
+Only the company name, architecture/construction-related positioning, and Saudi target market were initially provided. The owner subsequently supplied WhatsApp number 00966568881984 (+966568881984), approved for the site's contact form. No company brand file, logo, colors, fonts, history, service list, credentials, portfolio, email or office address were supplied. All styling is provisional and centralized in CSS tokens; the text wordmark is not presented as an official supplied logo. Architectural imagery is generated concept imagery, clearly identified. Architecture and construction are only broad brief-supported areas; service scope is explicitly pending confirmation. No claimed project locations, completion metrics, clients or certifications.
+
+## Working interactions
+Navigation and language switching preserve the current page. Gallery category filters and image detail dialogs are functional. 3D model supports drag, keyboard rotation, pause and reset.
+
+Contact CTAs on every page open the same validated bilingual inquiry form. On submission, format the name, email, project type and message into a WhatsApp message and open https://wa.me/966568881984 with URL-encoded text. The visitor must press Send inside WhatsApp; the site must never claim that a message was delivered. Display the destination number, a clear explanation of the WhatsApp handoff, a fallback link to reopen WhatsApp with the same message, copy-message action and Edit details action that preserves field values. There is no WhatsApp API integration, automatic server-side sending, email delivery, database or persistent storage of form data. The supplied fields are passed to WhatsApp only when the visitor initiates the handoff.
+
+## Profile links
+Provide an independent, Arabic-first, mobile-friendly social bio page at `/alaaalhussain/` using the name “الاء الحسين” / “Alaa Alhussain”. The owner supplied live Snapchat, TikTok and Instagram links plus a Gmail address and WhatsApp number for this profile. Render only these confirmed destinations; keep them editable in `src/lib/profile.ts` and do not show unprovided platforms as placeholder links. Display the portrait supplied by the owner in the bio avatar, cropped responsively within its circular frame. WhatsApp uses the number explicitly supplied for the bio in the latest request; never infer additional handles or destinations.
+
+## SEO and infrastructure
+Static Next.js export, crawler-readable initial HTML, per-page bilingual metadata for the architecture pages and appropriate Arabic metadata for the standalone bio, Open Graph/Twitter cards, organization and website structured data without invented details, and breadcrumb structured data for nested company pages. Absolute canonical URLs and hreflang for the architecture pages and sitemap entries are emitted only when NEXT_PUBLIC_SITE_URL is configured to a real public origin; never guess a domain. Robots and sitemap are generated as static files. Static frontend, no database/server capability. Core pages are responsive and keyboard accessible. No public publishing requested; save a checkpoint and show Preview.

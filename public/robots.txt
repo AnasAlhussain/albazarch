@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+# Set NEXT_PUBLIC_SITE_URL to enable the production sitemap.
