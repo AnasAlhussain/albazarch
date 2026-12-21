@@ -16,7 +16,6 @@ export function Eyebrow({
 }) {
   return (
     <div className={`eyebrow ${light ? "eyebrow-light" : ""}`}>
-      <span className="eyebrow-mark">✳</span>
       <span>{children}</span>
       {number && (
         <span className="section-number" dir="ltr">

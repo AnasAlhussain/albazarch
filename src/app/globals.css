@@ -2553,3 +2553,45 @@ a svg {
     transform: none;
   }
 }
+.footer-company-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 10px;
+}
+
+.footer-company-data {
+  display: grid;
+  gap: 8px;
+}
+
+.footer-company-data p {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+}
+
+.footer-qr {
+  flex: none;
+  width: 88px;
+  height: 88px;
+  padding: 5px;
+  background: #fff;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+@media (max-width: 700px) {
+  .footer-company-info {
+    order: 4;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .footer-qr {
+    width: 76px;
+    height: 76px;
+  }
+}

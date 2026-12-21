@@ -1,5 +1,5 @@
 "use client";
-
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState } from "react";
@@ -255,6 +255,33 @@ export function SiteShell({
                 </Link>
               ))}
             </nav>
+                    <div
+          className="footer-company-info"
+          dir={lang === "ar" ? "rtl" : "ltr"}
+        >
+          <div className="footer-company-data">
+            <p>
+              <span>
+                {lang === "ar" ? "الرقم الوطني الموحد:" : "Unified National Number:"}
+              </span>
+              <bdi dir="ltr">7004003393</bdi>
+            </p>
+            <p>
+              <span>
+                {lang === "ar" ? "رقم السجل التجاري:" : "Commercial Registration:"}
+              </span>
+              <bdi dir="ltr">4650200510</bdi>
+            </p>
+          </div>
+
+          <Image
+            src="/images/business-qr.png"
+            alt={lang === "ar" ? "رمز QR للمنشأة" : "Business QR code"}
+            width={96}
+            height={96}
+            className="footer-qr"
+          />
+        </div>
             <span className="footer-country">
               <span className="status-dot" />
               {c.saudi}
